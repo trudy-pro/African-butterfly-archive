@@ -376,7 +376,7 @@ const migrationOptions = [
   { label: "Partial Migrant", icon: "↔" },
 ];
 
-const butterflyMigrationInteractivePath = "/assets/archive-butterflies/revised%20migration/display.html?v=migration-tabs-one-line-20260529&embed=1";
+const butterflyMigrationInteractivePath = "/assets/archive-butterflies/revised%20migration/display.html?v=migration-secondary-spaced-row-20260529&embed=1";
 
 const positions = [
   [24, 23, 42], [21, 31, 54], [26, 38, 34], [22, 47, 36], [28, 55, 38],
@@ -1529,9 +1529,9 @@ function EastAfricaButterflyArchive() {
           <span className="grid h-10 w-10 shrink-0 place-items-center text-[#00833e] md:h-12 md:w-12 [&_svg]:h-9 [&_svg]:w-9 md:[&_svg]:h-11 md:[&_svg]:w-11" aria-hidden="true">
             <ButterflyOutlineIcon />
           </span>
-          <h1 className="truncate py-1 text-[21px] font-normal leading-[1.15] tracking-normal text-[#111] md:text-[28px]">
+          <h5 className="truncate py-1 text-[18px] font-normal leading-[1.15] tracking-normal text-[#111] md:text-[23px]">
             Africa Butterfly Archive
-          </h1>
+          </h5>
         </button>
 
         <div className="relative flex items-center justify-center gap-2 md:gap-5">
@@ -1570,7 +1570,7 @@ function EastAfricaButterflyArchive() {
             closeOpenModals();
             setPage("migration");
           }}
-          className="hidden min-h-[44px] min-w-[126px] items-center justify-center justify-self-end rounded-full bg-[#3f7339] px-6 text-[18px] font-normal text-white transition active:scale-95 md:inline-flex md:min-h-[50px] md:min-w-[164px] md:px-8 md:text-[23px]"
+          className="hidden min-h-[36px] min-w-[112px] items-center justify-center justify-self-end rounded-full bg-[#3f7339] px-5 text-[15px] font-normal leading-none text-white transition active:scale-95 md:inline-flex md:min-h-[44px] md:min-w-[144px] md:px-7 md:text-[18px]"
         >
           Migration
         </button>

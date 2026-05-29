@@ -22,15 +22,15 @@
       display:flex;
       justify-content:space-between;
       align-items:center;
-      gap:20px;
-      padding:16px 32px;
+      gap:44px;
+      padding:16px 48px;
       background-color:#ffffff;
       border-bottom:1px solid #f0f0f0;
       box-shadow:none;
       backdrop-filter:none;
     }
     .navbar-brand {
-      flex:1;
+      flex:0 0 24%;
     }
     #nav-brand {
       font-family:"Georgia", serif;
@@ -44,11 +44,11 @@
     .navbar-end {
       display:flex;
       justify-content:flex-end;
-      flex:1;
+      flex:0 0 18%;
     }
     #nav-tabs {
-      display:flex; align-items:center; justify-content:center;
-      gap:12px;
+      display:flex; align-items:center; justify-content:space-between;
+      gap:26px;
       flex:1;
       min-width:0;
       overflow-x:auto;
@@ -442,10 +442,13 @@
 
     @media (max-width: 1500px) {
       #nav {
-        padding:14px 28px;
+        padding:14px 34px;
         min-height:70px;
-        gap:16px;
+        gap:28px;
       }
+      .navbar-brand { flex-basis:22%; }
+      .navbar-end { flex-basis:16%; }
+      #nav-tabs { gap:18px; }
       #nav-brand { font-size:1.2rem; }
       .nav-tab {
         padding:6px 14px 6px 6px;
